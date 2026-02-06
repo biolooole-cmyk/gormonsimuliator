@@ -1,0 +1,836 @@
+/* ============================================
+   СУЧАСНИЙ STEM-ДИЗАЙН
+   Кольорова палітра та типографіка
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Кольорова палітра */
+    --color-bg-primary: #F7F9FC;
+    --color-bg-secondary: #FFFFFF;
+    --color-bg-tertiary: #F1F5F9;
+    
+    --color-accent-primary: #4F46E5;
+    --color-accent-secondary: #6366F1;
+    --color-accent-tertiary: #14B8A6;
+    --color-accent-success: #22C55E;
+    
+    --color-text-primary: #1F2937;
+    --color-text-secondary: #6B7280;
+    --color-text-tertiary: #9CA3AF;
+    
+    --color-hypo: #3B82F6;
+    --color-hyper: #F97316;
+    --color-normal: #22C55E;
+    
+    --color-border: #E5E7EB;
+    --color-shadow: rgba(0, 0, 0, 0.05);
+    --color-shadow-hover: rgba(0, 0, 0, 0.1);
+    
+    /* Типографіка */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    
+    /* Відступи */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    
+    /* Радіуси */
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+}
+
+body {
+    font-family: var(--font-family);
+    background: var(--color-bg-primary);
+    color: var(--color-text-primary);
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: var(--spacing-lg);
+    font-weight: var(--font-weight-normal);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-xl);
+    box-shadow: 0 4px 24px var(--color-shadow);
+    overflow: hidden;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+
+header {
+    background: linear-gradient(135deg, var(--color-accent-primary) 0%, var(--color-accent-secondary) 100%);
+    color: white;
+    padding: var(--spacing-2xl);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: var(--spacing-md);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: -0.02em;
+}
+
+.subtitle {
+    font-size: 1.15em;
+    opacity: 0.95;
+    font-weight: var(--font-weight-normal);
+}
+
+.warning {
+    background: rgba(251, 191, 36, 0.15);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+    font-size: 0.9em;
+    font-weight: var(--font-weight-medium);
+}
+
+/* ============================================
+   TABS (Навігація)
+   ============================================ */
+
+.tabs {
+    display: flex;
+    background: var(--color-bg-tertiary);
+    border-bottom: 1px solid var(--color-border);
+    overflow-x: auto;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: var(--spacing-lg) var(--spacing-xl);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-secondary);
+    transition: all 0.2s ease;
+    border-bottom: 3px solid transparent;
+    font-family: var(--font-family);
+    position: relative;
+}
+
+.tab-btn:hover {
+    background: rgba(79, 70, 229, 0.05);
+    color: var(--color-accent-primary);
+}
+
+.tab-btn.active {
+    color: var(--color-accent-primary);
+    border-bottom-color: var(--color-accent-primary);
+    background: var(--color-bg-secondary);
+}
+
+.tab-content {
+    display: none;
+    padding: var(--spacing-2xl);
+    animation: fadeIn 0.3s ease;
+    background: var(--color-bg-secondary);
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(8px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* ============================================
+   ОГЛЯД СИСТЕМИ
+   ============================================ */
+
+.glands-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+}
+
+.gland-card {
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    box-shadow: 0 2px 8px var(--color-shadow);
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.gland-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px var(--color-shadow-hover);
+    border-color: var(--color-accent-primary);
+}
+
+.gland-card h3 {
+    color: var(--color-accent-primary);
+    margin-bottom: var(--spacing-md);
+    font-size: 1.4em;
+    font-weight: var(--font-weight-semibold);
+}
+
+.gland-info {
+    color: var(--color-text-secondary);
+    font-size: 0.95em;
+    line-height: 1.7;
+}
+
+.gland-info ul {
+    margin-left: var(--spacing-lg);
+    margin-top: var(--spacing-sm);
+}
+
+.gland-info li {
+    margin: var(--spacing-xs) 0;
+}
+
+/* ============================================
+   ВІЗУАЛІЗАЦІЯ
+   ============================================ */
+
+.visualization-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-xl);
+    margin-top: var(--spacing-xl);
+}
+
+.body-diagram {
+    background: var(--color-bg-tertiary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    box-shadow: 0 2px 8px var(--color-shadow);
+}
+
+#body-svg {
+    width: 100%;
+    height: auto;
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.body-part {
+    fill: var(--color-bg-tertiary);
+    stroke: var(--color-border);
+    stroke-width: 1.5;
+}
+
+.gland {
+    stroke-width: 2;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.gland:hover {
+    opacity: 0.85;
+    cursor: help;
+}
+
+.gland.selected-gland {
+    stroke: currentColor;
+    stroke-width: 3;
+    filter: drop-shadow(0 0 8px currentColor);
+}
+
+.gland.hypo {
+    opacity: 0.6;
+    filter: brightness(0.8);
+}
+
+.gland.hyper {
+    filter: brightness(1.2) drop-shadow(0 0 8px currentColor);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+}
+
+/* ============================================
+   ЛАБОРАТОРІЯ
+   ============================================ */
+
+.lab-step {
+    margin: var(--spacing-xl) 0;
+}
+
+.lab-step.hidden {
+    display: none !important;
+}
+
+.glands-selection {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+.gland-select-btn {
+    padding: var(--spacing-lg);
+    background: var(--color-bg-secondary);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: var(--font-weight-semibold);
+    transition: all 0.2s ease;
+    text-align: center;
+    color: var(--color-text-primary);
+    font-family: var(--font-family);
+}
+
+.gland-select-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--color-shadow-hover);
+    border-color: var(--color-accent-primary);
+    background: rgba(79, 70, 229, 0.05);
+}
+
+.gland-select-btn.selected {
+    background: rgba(79, 70, 229, 0.1);
+    border-color: var(--color-accent-primary);
+    color: var(--color-accent-primary);
+}
+
+.hormone-controls {
+    display: none;
+    margin-top: var(--spacing-xl);
+}
+
+.hormone-controls:not(.hidden) {
+    display: block;
+}
+
+.hormone-group {
+    background: var(--color-bg-tertiary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    margin-bottom: var(--spacing-lg);
+    border-left: 4px solid var(--color-accent-primary);
+}
+
+.hormone-group.hidden {
+    display: none !important;
+}
+
+.hormone-group h4 {
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-lg);
+    font-size: 1.2em;
+    font-weight: var(--font-weight-semibold);
+}
+
+.hormone-slider {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin: var(--spacing-md) 0;
+    padding: var(--spacing-md);
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    transition: all 0.2s ease;
+}
+
+.hormone-slider:hover {
+    border-color: var(--color-accent-primary);
+    box-shadow: 0 2px 8px var(--color-shadow);
+}
+
+.hormone-slider label {
+    flex: 1;
+    font-weight: var(--font-weight-medium);
+    min-width: 200px;
+    color: var(--color-text-primary);
+}
+
+.hormone-range {
+    flex: 2;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--color-border);
+    outline: none;
+    -webkit-appearance: none;
+    transition: background 0.2s;
+}
+
+.hormone-range:hover {
+    background: #D1D5DB;
+}
+
+.hormone-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--color-accent-primary);
+    cursor: pointer;
+    box-shadow: 0 2px 6px var(--color-shadow-hover);
+    transition: all 0.2s;
+}
+
+.hormone-range::-webkit-slider-thumb:hover {
+    transform: scale(1.1);
+    box-shadow: 0 3px 8px var(--color-shadow-hover);
+}
+
+.hormone-range::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--color-accent-primary);
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 2px 6px var(--color-shadow-hover);
+    transition: all 0.2s;
+}
+
+.hormone-range::-moz-range-thumb:hover {
+    transform: scale(1.1);
+}
+
+.hormone-value {
+    min-width: 70px;
+    text-align: center;
+    font-weight: var(--font-weight-semibold);
+    font-size: 1em;
+    color: var(--color-accent-primary);
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: rgba(79, 70, 229, 0.1);
+    border-radius: var(--radius-sm);
+}
+
+/* ============================================
+   КНОПКИ
+   ============================================ */
+
+.btn-primary,
+.btn-secondary,
+.btn-reset {
+    padding: var(--spacing-md) var(--spacing-xl);
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-weight: var(--font-weight-semibold);
+    font-size: 1em;
+    transition: all 0.2s ease;
+    font-family: var(--font-family);
+    box-shadow: 0 2px 4px var(--color-shadow);
+}
+
+.btn-primary {
+    background: var(--color-accent-primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #4338CA;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px var(--color-shadow-hover);
+}
+
+.btn-secondary {
+    background: var(--color-text-secondary);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #4B5563;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px var(--color-shadow-hover);
+}
+
+.btn-reset {
+    background: #EF4444;
+    color: white;
+}
+
+.btn-reset:hover {
+    background: #DC2626;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px var(--color-shadow-hover);
+}
+
+.experiment-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+    align-items: center;
+    margin-top: var(--spacing-lg);
+}
+
+/* ============================================
+   РЕЗУЛЬТАТИ ЕКСПЕРИМЕНТУ
+   ============================================ */
+
+.results-section {
+    margin-top: var(--spacing-xl);
+    background: var(--color-bg-tertiary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    margin-bottom: var(--spacing-lg);
+}
+
+.results-section h3 {
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-lg);
+    font-size: 1.3em;
+    font-weight: var(--font-weight-semibold);
+}
+
+#symptoms-display {
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    min-height: 150px;
+    border: 1px solid var(--color-border);
+}
+
+.symptom-item {
+    padding: var(--spacing-md);
+    margin: var(--spacing-sm) 0;
+    border-radius: var(--radius-md);
+    border-left: 4px solid;
+    background: var(--color-bg-secondary);
+}
+
+.symptom-item.mild {
+    background: rgba(251, 191, 36, 0.1);
+    border-color: #FBBF24;
+}
+
+.symptom-item.moderate {
+    background: rgba(249, 115, 22, 0.1);
+    border-color: #F97316;
+}
+
+.symptom-item.severe {
+    background: rgba(239, 68, 68, 0.1);
+    border-color: #EF4444;
+}
+
+.symptom-detail {
+    margin-top: var(--spacing-sm);
+    padding: var(--spacing-md);
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: var(--radius-sm);
+    font-size: 0.9em;
+    color: var(--color-text-secondary);
+}
+
+.symptom-cause {
+    color: var(--color-text-secondary);
+    font-style: italic;
+    margin: var(--spacing-xs) 0;
+}
+
+.symptom-system {
+    display: inline-block;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    margin: var(--spacing-xs);
+    background: rgba(79, 70, 229, 0.1);
+    border-radius: var(--radius-sm);
+    font-size: 0.85em;
+    color: var(--color-accent-primary);
+    font-weight: var(--font-weight-medium);
+}
+
+/* ============================================
+   АНАЛІЗ ТА ВИСНОВКИ
+   ============================================ */
+
+.info-card {
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    margin: var(--spacing-lg) 0;
+    border-left: 4px solid var(--color-accent-primary);
+}
+
+.info-card h3,
+.info-card h4 {
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-md);
+    font-weight: var(--font-weight-semibold);
+}
+
+.hormone-property {
+    margin: var(--spacing-sm) 0;
+    padding: var(--spacing-sm);
+    background: var(--color-bg-tertiary);
+    border-radius: var(--radius-sm);
+    color: var(--color-text-secondary);
+}
+
+.hormone-property strong {
+    color: var(--color-text-primary);
+    font-weight: var(--font-weight-semibold);
+}
+
+.medical-recommendation {
+    background: rgba(251, 191, 36, 0.1);
+    border-left: 4px solid #FBBF24;
+    padding: var(--spacing-xl);
+    margin: var(--spacing-lg) 0;
+    border-radius: var(--radius-md);
+}
+
+.medical-recommendation h5 {
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-md);
+    font-weight: var(--font-weight-semibold);
+}
+
+.medical-recommendation ul {
+    margin-left: var(--spacing-lg);
+    color: var(--color-text-secondary);
+}
+
+/* ============================================
+   КЛІНІЧНІ ЗАВДАННЯ
+   ============================================ */
+
+.clinical-task {
+    transition: all 0.2s ease;
+    border: 1px solid var(--color-border);
+}
+
+.clinical-task:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px var(--color-shadow-hover);
+}
+
+.task-select,
+.task-input {
+    transition: all 0.2s ease;
+    border: 1px solid var(--color-border);
+    font-family: var(--font-family);
+}
+
+.task-select:focus,
+.task-input:focus {
+    outline: none;
+    border-color: var(--color-accent-primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.task-result {
+    animation: fadeIn 0.3s ease-in;
+}
+
+/* ============================================
+   ІНДИКАТОРИ СТАНУ
+   ============================================ */
+
+.status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: var(--spacing-sm);
+}
+
+.status-indicator.normal {
+    background: var(--color-normal);
+}
+
+.status-indicator.hypo {
+    background: var(--color-hypo);
+}
+
+.status-indicator.hyper {
+    background: var(--color-hyper);
+}
+
+/* ============================================
+   TOOLTIPS
+   ============================================ */
+
+.gland-tooltip {
+    position: absolute;
+    background: rgba(31, 41, 55, 0.95);
+    color: white;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    font-size: 0.9em;
+    pointer-events: none;
+    z-index: 1000;
+    max-width: 280px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    font-family: var(--font-family);
+}
+
+.gland-tooltip::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: rgba(31, 41, 55, 0.95);
+}
+
+.tooltip {
+    position: relative;
+    cursor: help;
+    border-bottom: 1px dotted var(--color-accent-primary);
+}
+
+.tooltip:hover::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(31, 41, 55, 0.95);
+    color: white;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius-sm);
+    white-space: nowrap;
+    z-index: 1000;
+    font-size: 0.85em;
+    margin-bottom: var(--spacing-xs);
+    font-family: var(--font-family);
+}
+
+/* ============================================
+   АДАПТИВНІСТЬ
+   ============================================ */
+
+@media (max-width: 768px) {
+    body {
+        padding: var(--spacing-md);
+    }
+    
+    header {
+        padding: var(--spacing-xl);
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+    
+    .subtitle {
+        font-size: 1em;
+    }
+    
+    .tabs {
+        flex-direction: column;
+    }
+    
+    .tab-btn {
+        border-bottom: 1px solid var(--color-border);
+        border-right: none;
+        padding: var(--spacing-md) var(--spacing-lg);
+    }
+    
+    .tab-btn.active {
+        border-bottom-color: var(--color-accent-primary);
+    }
+    
+    .tab-content {
+        padding: var(--spacing-lg);
+    }
+    
+    .visualization-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .glands-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hormone-slider {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .hormone-slider label {
+        min-width: auto;
+    }
+    
+    .glands-selection {
+        grid-template-columns: 1fr;
+    }
+    
+    .experiment-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .btn-primary,
+    .btn-secondary,
+    .btn-reset {
+        width: 100%;
+    }
+}
+
+/* ============================================
+   ДОДАТКОВІ СТИЛІ
+   ============================================ */
+
+#current-changes-panel {
+    background: var(--color-bg-tertiary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+#selected-gland-info {
+    background: var(--color-bg-tertiary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Плавні переходи для всіх інтерактивних елементів */
+* {
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}

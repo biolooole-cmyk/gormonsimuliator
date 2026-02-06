@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гормональний баланс людини: STEM-симуляція</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌡️ Гормональний баланс людини</h1>
+            <p class="subtitle">Регуляція, зворотні зв'язки та порушення</p>
+            <div class="warning">
+                ⚠️ <strong>Увага:</strong> Ця симуляція призначена виключно для освітніх цілей. 
+                Вона не є медичною консультацією та не може замінити професійну медичну допомогу.
+            </div>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="overview">Огляд системи</button>
+            <button class="tab-btn" data-tab="experiment">Лабораторія</button>
+            <button class="tab-btn" data-tab="tasks">Завдання</button>
+        </nav>
+
+        <!-- Огляд ендокринної системи -->
+        <section id="overview" class="tab-content active">
+            <h2>Огляд ендокринної системи</h2>
+            <div class="glands-grid">
+                <!-- Гіпофіз -->
+                <div class="gland-card" data-gland="pituitary" style="border-left: 5px solid #9b59b6;">
+                    <h3>🧠 Гіпофіз <span style="color: #9b59b6; font-size: 1.2em;">●</span></h3>
+                    <div class="gland-info">
+                        <p><strong>Розташування:</strong> Основа головного мозку</p>
+                        <p><strong>Долі:</strong> Передня, проміжна, задня</p>
+                        <p><strong>Колір залози:</strong> <span style="color: #9b59b6; font-weight: bold;">Фіолетовий</span></p>
+                        <p><strong>Гормони:</strong></p>
+                        <ul>
+                            <li>Передня: АКТГ, ТТГ, ФСГ, ЛГ, СТГ, Пролактин</li>
+                            <li>Проміжна: МСГ</li>
+                            <li>Задня: Вазопресин, Окситоцин</li>
+                        </ul>
+                        <p><strong>Функція:</strong> Контроль інших ендокринних залоз (головна залоза ендокринної системи)</p>
+                    </div>
+                </div>
+
+                <!-- Епіфіз -->
+                <div class="gland-card" data-gland="pineal" style="border-left: 5px solid #1a237e;">
+                    <h3>🌙 Епіфіз <span style="color: #1a237e; font-size: 1.2em;">●</span></h3>
+                    <div class="gland-info">
+                        <p><strong>Розташування:</strong> Центр головного мозку</p>
+                        <p><strong>Колір залози:</strong> <span style="color: #1a237e; font-weight: bold;">Темно-синій</span></p>
+                        <p><strong>Гормон:</strong> Мелатонін</p>
+                        <p><strong>Функція:</strong> Регуляція сну та циркадних ритмів</p>
+                    </div>
+                </div>
+
+                <!-- Щитоподібна залоза -->
+                <div class="gland-card" data-gland="thyroid" style="border-left: 5px solid #00bcd4;">
+                    <h3>🦋 Щитоподібна залоза <span style="color: #00bcd4; font-size: 1.2em;">●</span></h3>
+                    <div class="gland-info">
+                        <p><strong>Розташування:</strong> Передня частина шиї</p>
+                        <p><strong>Колір залози:</strong> <span style="color: #00bcd4; font-weight: bold;">Бірюзовий</span></p>
+                        <p><strong>Гормони:</strong> Т3, Т4, Кальцитонін</p>
+                        <p><strong>Функція:</strong> Регуляція метаболізму та росту</p>
+                    </div>
+                </div>
+
+                <!-- Паращитоподібні залози -->
+                <div class="gland-card" data-gland="parathyroid" style="border-left: 5px solid #4fc3f7;">
+                    <h3>🔷 Паращитоподібні залози <span style="color: #4fc3f7; font-size: 1.2em;">●</span></h3>
+                    <div class="gland-info">
+                        <p><strong>Розташування:</strong> Біля щитоподібної залози</p>
+                        <p><strong>Колір залози:</strong> <span style="color: #4fc3f7; font-weight: bold;">Світло-блакитний</span></p>
+                        <p><strong>Гормон:</strong> ПТГ (паратгормон)</p>
+                        <p><strong>Функція:</strong> Регуляція кальцію в крові</p>
+                    </div>
+                </div>
+
+                <!-- Наднирники -->
+                <div class="gland-card" data-gland="adrenal" style="border-left: 5px solid #ff9800;">
+                    <h3>⚡ Наднирники <span style="color: #ff9800; font-size: 1.2em;">●</span></h3>
+                    <div class="gland-info">
+                        <p><strong>Розташування:</strong> Над нирками</p>
+                        <p><strong>Колір залози:</strong> <span style="color: #ff9800; font-weight: bold;">Помаранчевий</span></p>
+                        <p><strong>Кора:</strong> Кортизол, Альдостерон, Андрогени</p>
+                        <p><strong>Мозкова речовина:</strong> Адреналін, Норадреналін</p>
+                        <p><strong>Функція:</strong> Стрес-відповідь та гомеостаз</p>
+                    </div>
+                </div>
+
+                <!-- Тимус -->
+                <div class="gland-card" data-gland="thymus" style="border-left: 5px solid #4caf50;">
+                    <h3>🛡️ Тимус <span style="color: #4caf50; font-size: 1.2em;">●</span></h3>
+                    <div class="gland-info">
+                        <p><strong>Розташування:</strong> За грудиною</p>
+                        <p><strong>Колір залози:</strong> <span style="color: #4caf50; font-weight: bold;">Зелений</span></p>
+                        <p><strong>Гормони:</strong> Тимозин, Тимопоетин</p>
+                        <p><strong>Функція:</strong> Розвиток імунної системи (активний у дитячому віці)</p>
+                    </div>
+                </div>
+
+                <!-- Підшлункова залоза -->
+                <div class="gland-card" data-gland="pancreas" style="border-left: 5px solid #ffeb3b;">
+                    <h3>🍯 Підшлункова залоза <span style="color: #ffeb3b; font-size: 1.2em;">●</span></h3>
+                    <div class="gland-info">
+                        <p><strong>Розташування:</strong> За шлунком</p>
+                        <p><strong>Колір залози:</strong> <span style="color: #ffeb3b; font-weight: bold;">Жовтий</span></p>
+                        <p><strong>Гормони:</strong> Інсулін, Глюкагон, Соматостатин</p>
+                        <p><strong>Функція:</strong> Регуляція рівня глюкози в крові</p>
+                    </div>
+                </div>
+
+                <!-- Статеві залози -->
+                <div class="gland-card" data-gland="gonads" style="border-left: 5px solid #e91e63;">
+                    <h3>💎 Статеві залози <span style="color: #e91e63; font-size: 1.2em;">●</span></h3>
+                    <div class="gland-info">
+                        <p><strong>Розташування:</strong> Яєчники (жінки) / Сім'яники (чоловіки)</p>
+                        <p><strong>Колір залози:</strong> <span style="color: #e91e63; font-weight: bold;">Рожевий/Синій</span></p>
+                        <p><strong>Гормони:</strong> Естроген, Прогестерон, Тестостерон</p>
+                        <p><strong>Функція:</strong> Репродуктивна функція та вторинні статеві ознаки</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Біохімічні основи та освітня цінність -->
+            <div class="analysis-section" style="margin-top: 30px;">
+                <h3>Біохімічні основи</h3>
+                <div class="info-card">
+                    <h4>Що таке гормон?</h4>
+                    <p>Гормон - це <strong>хімічна речовина</strong>, яка виробляється ендокринною залозою та виділяється в кров. 
+                    Гормони транспортуються кров'ю до органів-мішеней, де зв'язуються зі специфічними рецепторами 
+                    та змінюють функцію клітин.</p>
+                    
+                    <h5 style="margin-top: 15px;">Типи гормонів:</h5>
+                    <ul>
+                        <li><strong>Пептидні гормони:</strong> Складаються з амінокислот, зв'язуються з мембранними рецепторами 
+                        (наприклад, інсулін, АКТГ, ТТГ)</li>
+                        <li><strong>Стероїдні гормони:</strong> Похідні холестеролу, проходять через мембрану клітини 
+                        та зв'язуються з внутрішньоклітинними рецепторами (наприклад, кортизол, естроген, тестостерон)</li>
+                        <li><strong>Похідні амінокислот:</strong> Синтезуються з амінокислот (наприклад, тироїдні гормони Т3, Т4)</li>
+                    </ul>
+                    
+                    <h5 style="margin-top: 15px;">Механізми дії:</h5>
+                    <ul>
+                        <li><strong>Мембранний рецептор:</strong> Гормон зв'язується з рецептором на поверхні клітини, 
+                        що запускає каскад сигнальних реакцій всередині клітини</li>
+                        <li><strong>Внутрішньоклітинний рецептор:</strong> Гормон проходить через мембрану клітини 
+                        та зв'язується з рецептором у цитоплазмі або ядрі, безпосередньо впливаючи на транскрипцію генів</li>
+                    </ul>
+                    
+                    <h5 style="margin-top: 15px;">Освітня цінність симуляції:</h5>
+                    <p>Симуляція дозволяє дослідити, як <strong>хімічні речовини (гормони)</strong> впливають на організм через 
+                    конкретні біохімічні механізми. Кожна зміна рівня гормону має причинно-наслідковий ланцюг, 
+                    який можна простежити від молекули до системних ефектів.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Експериментальна лабораторія -->
+        <section id="experiment" class="tab-content">
+            <h2>Експериментальна лабораторія</h2>
+            
+            <div class="experiment-controls">
+                <div class="control-group">
+                    <label>Стать:</label>
+                    <select id="gender-select">
+                        <option value="female">Жінка</option>
+                        <option value="male">Чоловік</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label>Вік:</label>
+                    <input type="number" id="age-input" min="0" max="100" value="30">
+                    <span>років</span>
+                </div>
+            </div>
+            
+            <!-- Компактна SVG-схема в лабораторії -->
+            <div class="lab-visualization" style="margin: 20px 0; padding: 15px; background: #f8f9fa; border-radius: 10px; display: flex; align-items: center; gap: 20px;">
+                <div style="flex: 0 0 200px;">
+                    <h4 style="margin-bottom: 10px; font-size: 0.9em; color: #666;">Схема ендокринної системи</h4>
+                    <svg id="body-svg" viewBox="0 0 400 800" style="width: 100%; max-width: 200px; height: auto;">
+                        <!-- Голова -->
+                        <ellipse cx="200" cy="100" rx="80" ry="100" class="body-part" id="head"/>
+                        
+                        <!-- Шия -->
+                        <rect x="160" y="200" width="80" height="60" class="body-part" id="neck"/>
+                        
+                        <!-- Тулуб -->
+                        <ellipse cx="200" cy="400" rx="120" ry="200" class="body-part" id="torso"/>
+                        
+                        <!-- Руки -->
+                        <ellipse cx="80" cy="350" rx="40" ry="120" class="body-part" id="arm-left"/>
+                        <ellipse cx="320" cy="350" rx="40" ry="120" class="body-part" id="arm-right"/>
+                        
+                        <!-- Ноги -->
+                        <ellipse cx="150" cy="650" rx="50" ry="120" class="body-part" id="leg-left"/>
+                        <ellipse cx="250" cy="650" rx="50" ry="120" class="body-part" id="leg-right"/>
+                        
+                        <!-- Гіпофіз -->
+                        <circle cx="200" cy="120" r="15" class="gland" id="gland-pituitary" data-gland="pituitary"/>
+                        
+                        <!-- Епіфіз -->
+                        <circle cx="200" cy="90" r="8" class="gland" id="gland-pineal" data-gland="pineal"/>
+                        
+                        <!-- Щитоподібна залоза -->
+                        <ellipse cx="200" cy="230" rx="20" ry="25" class="gland" id="gland-thyroid" data-gland="thyroid"/>
+                        
+                        <!-- Паращитоподібні -->
+                        <circle cx="185" cy="235" r="5" class="gland" id="gland-parathyroid" data-gland="parathyroid"/>
+                        <circle cx="215" cy="235" r="5" class="gland" id="gland-parathyroid-2" data-gland="parathyroid"/>
+                        
+                        <!-- Наднирники -->
+                        <ellipse cx="150" cy="350" rx="15" ry="25" class="gland" id="gland-adrenal-left" data-gland="adrenal"/>
+                        <ellipse cx="250" cy="350" rx="15" ry="25" class="gland" id="gland-adrenal-right" data-gland="adrenal"/>
+                        
+                        <!-- Тимус -->
+                        <ellipse cx="200" cy="280" rx="30" ry="20" class="gland" id="gland-thymus" data-gland="thymus"/>
+                        
+                        <!-- Підшлункова залоза -->
+                        <ellipse cx="200" cy="450" rx="25" ry="15" class="gland" id="gland-pancreas" data-gland="pancreas"/>
+                        
+                        <!-- Статеві залози (залежно від статі) -->
+                        <circle cx="200" cy="520" r="12" class="gland" id="gland-gonads" data-gland="gonads"/>
+                    </svg>
+                </div>
+                <div style="flex: 1; font-size: 0.85em; color: #666;">
+                    <p><strong>Наведіть курсор на залозу</strong> на схемі, щоб дізнатися більше про неї.</p>
+                    <p style="margin-top: 10px;">Схема показує стан залоз: <span style="color: #28a745;">●</span> норма, <span style="color: #dc3545;">●</span> гіпофункція, <span style="color: #ffc107;">●</span> гіперфункція</p>
+                </div>
+            </div>
+
+            <!-- Крок 1: Вибір залози -->
+            <div class="lab-step" id="step-select-gland">
+                <h3>Крок 1: Оберіть ендокринну залозу для дослідження</h3>
+                <div class="glands-selection">
+                    <button class="gland-select-btn" data-gland="pituitary" style="border-color: #9b59b6;">
+                        <span style="color: #9b59b6; font-size: 1.5em;">●</span> Гіпофіз
+                    </button>
+                    <button class="gland-select-btn" data-gland="pineal" style="border-color: #7b68ee;">
+                        <span style="color: #7b68ee; font-size: 1.5em;">●</span> Епіфіз
+                    </button>
+                    <button class="gland-select-btn" data-gland="thyroid" style="border-color: #00bcd4;">
+                        <span style="color: #00bcd4; font-size: 1.5em;">●</span> Щитоподібна
+                    </button>
+                    <button class="gland-select-btn" data-gland="parathyroid" style="border-color: #4fc3f7;">
+                        <span style="color: #4fc3f7; font-size: 1.5em;">●</span> Паращитоподібні
+                    </button>
+                    <button class="gland-select-btn" data-gland="adrenal" style="border-color: #ff9800;">
+                        <span style="color: #ff9800; font-size: 1.5em;">●</span> Наднирники
+                    </button>
+                    <button class="gland-select-btn" data-gland="thymus" style="border-color: #4caf50;">
+                        <span style="color: #4caf50; font-size: 1.5em;">●</span> Тимус
+                    </button>
+                    <button class="gland-select-btn" data-gland="pancreas" style="border-color: #ffeb3b;">
+                        <span style="color: #ffeb3b; font-size: 1.5em;">●</span> Підшлункова
+                    </button>
+                    <button class="gland-select-btn" data-gland="gonads" style="border-color: #e91e63;">
+                        <span style="color: #e91e63; font-size: 1.5em;">●</span> Статеві
+                    </button>
+                </div>
+            </div>
+
+            <!-- Крок 2: Вибір та регуляція гормонів -->
+            <div class="lab-step hidden" id="step-select-hormones">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <h3>Крок 2: Оберіть гормони для експерименту</h3>
+                    <button id="back-to-glands-btn" class="btn-secondary">← Назад до вибору залози</button>
+                </div>
+                
+                <div id="selected-gland-info" style="background: #f8f9fa; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 5px solid;">
+                    <h4 style="margin-bottom: 10px;">Обрана залоза</h4>
+                    <div id="selected-gland-name" style="font-size: 1.1em; margin-bottom: 10px;"></div>
+                    <div id="selected-gland-description" style="color: #666; font-style: italic;"></div>
+                </div>
+                
+                <!-- Панель поточних змін -->
+                <div id="current-changes-panel" style="background: #e7f3ff; padding: 15px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid #667eea; display: none;">
+                    <h4 style="margin-bottom: 10px; color: #667eea;">📝 Обрані гормони та зміни</h4>
+                    <div id="current-changes-list" style="font-size: 0.9em;"></div>
+                    <p style="margin-top: 10px; font-size: 0.85em; color: #666; font-style: italic;">
+                        Ця панель показує всі гормони, які ви вже змінили. Значення зберігаються при перемиканні між залозами.
+                    </p>
+                </div>
+
+            <div class="hormone-controls" style="display: none;">
+                <h4>Регуляція гормонів (% від норми)</h4>
+                
+                <!-- Гіпофіз -->
+                <div class="hormone-group hidden" data-gland="pituitary">
+                    <h4>🧠 Гіпофіз <span style="color: #9b59b6;">●</span></h4>
+                    <div class="hormone-slider" data-hormone="ACTH">
+                        <label>АКТГ (Адренокортикотропний гормон)</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="TSH">
+                        <label>ТТГ (Тиреотропний гормон)</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="GH">
+                        <label>СТГ (Соматотропний гормон)</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Prolactin">
+                        <label>Пролактин</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="ADH">
+                        <label>Вазопресин (АДГ)</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="FSH">
+                        <label>ФСГ (Фолікулостимулюючий гормон)</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="LH">
+                        <label>ЛГ (Лuteїнізуючий гормон)</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Oxytocin">
+                        <label>Окситоцин</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                </div>
+
+                <!-- Щитоподібна залоза -->
+                <div class="hormone-group hidden" data-gland="thyroid">
+                    <h4>🦋 Щитоподібна залоза <span style="color: #00bcd4;">●</span></h4>
+                    <div class="hormone-slider" data-hormone="T3">
+                        <label>Т3 (Трійодтиронін)</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="T4">
+                        <label>Т4 (Тироксин)</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Calcitonin">
+                        <label>Кальцитонін</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                </div>
+
+                <!-- Паращитоподібні -->
+                <div class="hormone-group hidden" data-gland="parathyroid">
+                    <h4>🔷 Паращитоподібні залози <span style="color: #4fc3f7;">●</span></h4>
+                    <div class="hormone-slider" data-hormone="PTH">
+                        <label>ПТГ (Паратгормон)</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                </div>
+
+                <!-- Наднирники -->
+                <div class="hormone-group hidden" data-gland="adrenal">
+                    <h4>⚡ Наднирники <span style="color: #ff9800;">●</span></h4>
+                    <div class="hormone-slider" data-hormone="Cortisol">
+                        <label>Кортизол</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Aldosterone">
+                        <label>Альдостерон</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Adrenaline">
+                        <label>Адреналін</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Noradrenaline">
+                        <label>Норадреналін</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                </div>
+
+                <!-- Підшлункова залоза -->
+                <div class="hormone-group hidden" data-gland="pancreas">
+                    <h4>🍯 Підшлункова залоза <span style="color: #ffeb3b;">●</span></h4>
+                    <div class="hormone-slider" data-hormone="Insulin">
+                        <label>Інсулін</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Glucagon">
+                        <label>Глюкагон</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Somatostatin">
+                        <label>Соматостатин</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                </div>
+
+                <!-- Статеві гормони -->
+                <div class="hormone-group hidden" data-gland="gonads">
+                    <h4>💎 Статеві гормони <span style="color: #e91e63;">●</span></h4>
+                    <div class="hormone-slider" data-hormone="Estrogen">
+                        <label>Естроген</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Progesterone">
+                        <label>Прогестерон</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                    <div class="hormone-slider" data-hormone="Testosterone">
+                        <label>Тестостерон</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                </div>
+
+                <!-- Епіфіз -->
+                <div class="hormone-group hidden" data-gland="pineal">
+                    <h4>🌙 Епіфіз <span style="color: #7b68ee;">●</span></h4>
+                    <div class="hormone-slider" data-hormone="Melatonin">
+                        <label>Мелатонін</label>
+                        <input type="range" min="0" max="200" value="100" class="hormone-range">
+                        <span class="hormone-value">100%</span>
+                    </div>
+                </div>
+                
+                <!-- Тимус -->
+                <div class="hormone-group hidden" data-gland="thymus">
+                    <h4>🛡️ Тимус <span style="color: #4caf50;">●</span></h4>
+                    <p style="color: #666; font-style: italic;">Тимус активний переважно у дитячому віці. 
+                    У дорослих його функція зменшується.</p>
+                </div>
+            </div>
+            
+            <div class="experiment-actions" style="margin-top: 30px; padding: 20px; background: #f8f9fa; border-radius: 10px;">
+                <button id="apply-experiment-btn" class="btn-primary" style="padding: 15px 30px; font-size: 1.1em; margin-right: 15px;">
+                    ✅ Застосувати експеримент
+                </button>
+                <button id="reset-experiment-btn" class="btn-secondary" style="padding: 15px 30px; font-size: 1.1em;">
+                    🔄 Скинути результати експерименту
+                </button>
+                <button id="reset-all-btn" class="btn-reset" style="padding: 15px 30px; font-size: 1.1em; margin-left: 15px;">
+                    🏠 Скинути все до норми
+                </button>
+            </div>
+            </div>
+            
+            <!-- Результати експерименту (показуються після застосування) -->
+            <div id="experiment-results" class="hidden" style="margin-top: 40px; padding-top: 30px; border-top: 3px solid #dee2e6;">
+                <h2 style="color: #667eea; margin-bottom: 25px;">📊 Результати експерименту</h2>
+                
+                <!-- Симптоми -->
+                <div class="results-section">
+                    <h3>Виявлені симптоми</h3>
+                    <div id="symptoms-display"></div>
+                </div>
+                
+                <!-- Навчальний медичний висновок -->
+                <div class="results-section">
+                    <h3>📋 Навчальний медичний висновок</h3>
+                    <div id="feedback-analysis"></div>
+                </div>
+                
+                <!-- Медичні рекомендації -->
+                <div class="results-section">
+                    <h3>Освітні медичні рекомендації</h3>
+                    <div id="medical-recommendations"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Завдання -->
+        <section id="tasks" class="tab-content">
+            <h2>📋 Клінічні завдання</h2>
+            <p style="margin-bottom: 30px; color: #666;">
+                У цій вкладці ви зможете застосувати свої знання про гормональну регуляцію на практиці. 
+                Аналізуйте симптоми пацієнтів та визначайте ймовірні порушення ендокринної системи.
+            </p>
+            <p style="margin-bottom: 30px; padding: 15px; background: #fff3cd; border-left: 4px solid #ffc107; border-radius: 5px;">
+                <strong>⚠️ Увага:</strong> Це навчальне моделювання, а не медична консультація. 
+                Мета - формування причинно-наслідкового мислення та застосування знань на практиці.
+            </p>
+            
+            <div id="tasks-container"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
